@@ -3,7 +3,7 @@ title: "DevDeck One: an open-source Linux phone for building electronics anywher
 github: "https://github.com/Jpwaters09/DevDeck"
 description: "DevDeck is an open-source, modular Linux phone combining a smartphone, portable computer and electronics development platform in one device.\n\nPowered by a Raspberry Pi Compute Module 5, it features a touchscreen, camera, 4G, GPS, a range of built-in sensors, NFC and a rechargeable battery, all housed in a custom 3D-printed enclosure.\n\nAn onboard ESP32-S3 exposes GPIO pins, allowing users to connect and control their own electronic circuits on the go. Replaceable modules make the hardware repairable and upgradeable.\n\nDevDeck will also feature a custom interface, SDK, on-device AI and HDMI desktop mode, making it a versatile platform for communication, computing and electronics experimentation."
 created_at: "2026-12-12"
-total_time: "7h"
+total_time: "9h"
 ---
 
 # December 13, 2026: Researched and found suitable componenets
@@ -40,5 +40,20 @@ Added the following into the BOM file (more components to be added later, these 
 Changed the proximity sensor to one that is supported by the mainline kernel driver.
 
 ![](https://fabricate.hackclub-assets.com/ce0d7f893b6db0919520944e93ba54f57262dd4e489303a5a4942db248870c03/image-png/image_2026-12-15_202829102.png)
+
+**Total time spent: 2h**
+
+# December 16, 2026: Added more componenets to the BOM and mapped i2c addresses
+<!-- fabricate:entry 6579 -->
+
+Added the following components to the BOM:
+ - RTC battery holder
+ - Torch LED driver
+ - Raspberry Pi CM5 passive heat sink
+
+Also mapped every I2C address to avoid conflicts.
+
+![](https://fabricate.hackclub-assets.com/ca7c69a66d9d57b72449f8c93cdc265d2b4d57023d03f28bc98fd2abfede743f/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/4046cfc6fdac6d0f53d7fd33da9892e679661037773aa6d1b5b79dd54776cd72/image-png/image.png)
 
 **Total time spent: 2h**
