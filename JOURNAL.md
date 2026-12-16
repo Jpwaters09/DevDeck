@@ -43,7 +43,7 @@ Changed the proximity sensor to one that is supported by the mainline kernel dri
 
 **Total time spent: 2h**
 
-# December 16, 2026: Added more componenets to the BOM and mapped i2c addresses
+# December 16, 2026: Added more componenets to the BOM and mapped I2C addresses
 <!-- fabricate:entry 6579 -->
 
 Added the following components to the BOM:
