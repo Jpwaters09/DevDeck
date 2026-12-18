@@ -3,7 +3,7 @@ title: "DevDeck One: an open-source Linux phone for building electronics anywher
 github: "https://github.com/Jpwaters09/DevDeck"
 description: "DevDeck is an open-source, modular Linux phone combining a smartphone, portable computer and electronics development platform in one device.\n\nPowered by a Raspberry Pi Compute Module 5, it features a touchscreen, camera, 4G, GPS, a range of built-in sensors, NFC and a rechargeable battery, all housed in a custom 3D-printed enclosure.\n\nAn onboard ESP32-S3 exposes GPIO pins, allowing users to connect and control their own electronic circuits on the go. Replaceable modules make the hardware repairable and upgradeable.\n\nDevDeck will also feature a custom interface, SDK, on-device AI and HDMI desktop mode, making it a versatile platform for communication, computing and electronics experimentation."
 created_at: "2026-12-12"
-total_time: "9h"
+total_time: "14h"
 ---
 
 # December 13, 2026: Researched and found suitable componenets
@@ -57,3 +57,13 @@ Also mapped every I2C address to avoid conflicts.
 ![](https://fabricate.hackclub-assets.com/4046cfc6fdac6d0f53d7fd33da9892e679661037773aa6d1b5b79dd54776cd72/image-png/image.png)
 
 **Total time spent: 2h**
+
+# December 18, 2026: Finished off the BOM and started the schematic
+<!-- fabricate:entry 6792 -->
+
+Added a WIFI/Bluetooth antenna, and a multiplexer for the audio circuit to the BOM.
+Started the schematic in KiCad, added the USB-C, USB PD IC, and battery charging IC symbols, and wired them up.
+
+![](https://fabricate.hackclub-assets.com/f3b967c3cb9878fd234b041d8b4639c07f07f653ea32d22921d7e9f09aaaacf5/image-png/image_2026-12-18_192818150.png)
+
+**Total time spent: 5h**
